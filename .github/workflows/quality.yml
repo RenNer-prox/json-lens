@@ -11,4 +11,4 @@ jobs:
       - name: Check JavaScript syntax
         run: node --check app.js
       - name: Check required app features
-        run: node tests/smoke.js
+        run: node tests/smoke.cjs
